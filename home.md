@@ -21,9 +21,11 @@ UC Berkeley, Fall 2026
 
 </div>
 
-## Announcements:  Monday, November 23
-- Congratulations on finishing Postterm 1! Scores will be released soon.
-- Postterm 2 will be released next Friday, 12/4
+## Announcements:  Monday, November 30
+- Postterm 1 Scores have been released.
+- Friday's Talk will go over the Postterm 1 solutions
+- Postterm 2 will be released this Friday, 12/4, at 5PM and will close on Sunday, 12/6, at 11:59 PM
+- Lab attendance will be optional this week
   
 **Instructor:** <a href="https://people.eecs.berkeley.edu/~ddgarcia/">Teaching Professor Dan Garcia</a>  
 **Instructor’s OH:** Monday @ 2-3 PM in Gateway B1040 Bear  
