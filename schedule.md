@@ -1014,7 +1014,7 @@ Snap! Demos:
       <th>Mon 11/30</th>
       <td>
         Lec 25. Alumni Panel<br/>
-        (Video) (Slides)
+        (Video) <a href="https://docs.google.com/presentation/d/14HQzXKZ0pPBs47u8Vx2nlEvMMEkPFAAxuA27NHZC3Go/edit?usp=sharing">(Slides)</a>
       </td>
       <td rowspan="2"> Lab 21 OPTIONAL. Snap + Python Libraries <br/> </td>
       <td></td>
