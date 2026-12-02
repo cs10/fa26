@@ -21,11 +21,14 @@ UC Berkeley, Fall 2026
 
 </div>
 
-## Announcements:  Monday, November 30
+## Announcements:  Wednesday, December 2
 - Postterm 1 Scores have been released.
-- Friday's Talk will go over the Postterm 1 solutions
+- Friday's Talk will go over the Postterm 1 solutions. This will **not** be recorded.
+- There is a grading inconsistency for "HOFs III: Question b" on the Postterm 1: No Snap! No Python! exam. Please view <a href="https://edstem.org/us/courses/102681/discussion/8568931">Ed #668</a> and make a private Ed post if this applies to you. 
 - Postterm 2 will be released this Friday, 12/4, at 5PM and will close on Sunday, 12/6, at 11:59 PM
 - Lab attendance will be optional this week
+- Project 5 is due on Monday, 12/7, at 11:59 P.M. Oral Exams will be occurring throughout RRR Week (12/7-12/11), and sign-ups will be released soon.
+- Even though there is no final exam during the scheduled CS10 Final Exam Slot on Wednesday 12/16 from 7pm-10pm, you must be in Berkeley and available to meet in person if necessary. 
   
 **Instructor:** <a href="https://people.eecs.berkeley.edu/~ddgarcia/">Teaching Professor Dan Garcia</a>  
 **Instructor’s OH:** Monday @ 2-3 PM in Gateway B1040 Bear  
