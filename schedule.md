@@ -1049,7 +1049,7 @@ Snap! Demos:
         (Video)
       </td>
       <td></td>
-      <td> Disc 15: Postterm Review </td>
+      <td> Disc 15: Postterm Review (Optional) </td>
       <td><b>POSTTERM 2</b></td>
     </tr>
   </tbody>

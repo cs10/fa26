@@ -159,7 +159,7 @@ This page will be updated with discussion Worksheets and Solutions throughout th
     <tr>
       <td>Week 15</td>
       <td>Fri 12/4</td>
-      <td>Disc 15. Postterm 1 Review</td>
+      <td>Disc 15. Postterm 1 Review (Optional)</td>
       <td>Worksheet 14</td>
       <td>Solutions 14</td>
       <td>-</td>
