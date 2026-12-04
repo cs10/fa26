@@ -125,7 +125,7 @@ This page will be updated with discussion Worksheets and Solutions throughout th
       <td>Fri 11/6</td>
       <td>Disc 11. Welcome to Python!</td>
       <td><a href="https://docs.google.com/document/d/1DEFM-Q8FUHDjMywfyRbuNjlYQ-L9gMTL/edit?usp=sharing&ouid=108241901646567491558&rtpof=true&sd=true">Worksheet 11</a></td>
-      <td>Solutions 11</td>
+      <td><a href="https://docs.google.com/document/d/1TrUto2B4P6FZ2y5rcyRIDuBr4Sk5IUVj/edit?usp=sharing&ouid=110177695162691210647&rtpof=true&sd=true">Solutions 11</a></td>
       <td>
         <a href="https://realpython.com/cheatsheets/python/">Python Cheat Sheet</a> /
         <a href="https://www.online-python.com/">Online Python</a> /
