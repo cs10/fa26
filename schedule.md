@@ -1016,7 +1016,7 @@ Snap! Demos:
         Lec 25. Alumni Panel<br/>
         (Video) <a href="https://docs.google.com/presentation/d/14HQzXKZ0pPBs47u8Vx2nlEvMMEkPFAAxuA27NHZC3Go/edit?usp=sharing">(Slides)</a>
       </td>
-      <td rowspan="2"> Lab 19. OPTIONAL. Snap + Python Libraries <br/> </td>
+      <td rowspan="2">  <a href="https://cs10.org/bjc-r/topic/topic.html?topic=berkeley_bjc/libraries/libraries.topic&course=cs10_fa20.html&novideo&noreading&noassignment">Lab 19. OPTIONAL. Snap + Python Libraries</a> <br/> </td>
       <td></td>
       <td></td>
     </tr>
