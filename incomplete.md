@@ -27,7 +27,7 @@ Please make an EdStem post or come to Nahee's office hours to get the list of as
 
 ## How do I submit work / assignments?
 
-To submit projects 1-3, 4, and the final project, Lecture Quizzes, Discussion Worksheets, coding portions to exams, and Labs, students will use the current Gradescope instance. To submit Pyturis and complete exams, you will use the current PrairieLearn instance. You will ALSO need to submit ALL assignments to this Google Form (Link TBD), to let us know to update the assignment in our gradebook
+To submit projects 1-3, 4, and the final project, Lecture Quizzes, Discussion Worksheets, coding portions to exams, and Labs, students will use the current Gradescope instance. To submit Pyturis and complete exams, you will use the current PrairieLearn instance. You will ALSO need to submit ALL assignments to this [Google Form](https://docs.google.com/forms/d/e/1FAIpQLScqRRGe9XR0LpZYEdB5yn09vnbSBQn_0ScztsvCv4ruxKzX0A/viewform?usp=dialog), to let us know to update the assignment in our gradebook
 
 After taking exams, students will indicate completion of exams on this form. 
 
