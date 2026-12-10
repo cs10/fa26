@@ -43,7 +43,7 @@ Below is a quick reference for every platform we'll use this semester, along wit
 | Gradescope        | Submit Projects 1-4, Final Project, and labs | [Gradescope](https://www.gradescope.com/courses/{{ site.gradescope_course_id }}) | G7EE3P     |
 | bCourses          | Lecture recordings                | [bCourses](https://bcourses.berkeley.edu/courses/{{ site.bcourses_course_id }}/external_tools/90481) | —          |
 | iClicker          | Lecture/lab/discussion attendance | see [join links below](#iclicker-join-links)                        | —          |
-| PrairieLearn      | Exams (Quest, Midterm, Postterm)  | [PrairieLearn](https://us.prairielearn.com/)                        | TBD          |
+| PrairieLearn      | Exams (Quest, Midterm, Postterm)  | [PrairieLearn](https://us.prairielearn.com/)                        | U6V-K5Z-R9BF |
 | Snap!             | Programming environment           | [Snap!](https://snap.berkeley.edu/)                                 | —          |
 | GradeView         | Current grades                    | [GradeView](https://gradeview.eecs.berkeley.edu/login)              | —          |
 
@@ -61,7 +61,7 @@ Below is a quick reference for every platform we'll use this semester, along wit
     | Elise's Lab: 5-7PM (Wheeler Hall, Room 212) | [join.iclicker.com/LIUQ](https://join.iclicker.com/LIUQ) |
     | Discussion: 3-4PM (Anthropology and Art Practice Building, Room 160) | [join.iclicker.com/VDOP](https://join.iclicker.com/VDOP) |
     | Discussion: 4-5PM (Anthropology and Art Practice Building, Room 160) | [join.iclicker.com/GWZE](https://join.iclicker.com/GWZE) |
-* **PrairieLearn**: Where you'll take exams (Quest, Midterm, Postterm). We'll manually add you later in the semester — if you're not added when you need it, post on EdStem.
+* **PrairieLearn**: Where you'll take exams (Quest, Midterm, Postterm). If you're not already enrolled, self-enroll at [PrairieLearn](https://us.prairielearn.com/) with the code `U6V-K5Z-R9BF`. If you have trouble enrolling, post on EdStem.
 * **Snap!**: Our block-based programming language for the first half of the semester. Set up your account with the [Snap! Account Setup Guide](https://docs.google.com/document/d/1yP818HbagO1fVR1Oor162raXztaXeRqcQI3TkH-WiKA/edit?usp=sharing).
 * **Gradeview**: Where you'll check your current grade. Sign in with your UC Berkeley credentials. Note that Gradeview won't be functional until later in the semester; we'll notify you once it's ready.
 
